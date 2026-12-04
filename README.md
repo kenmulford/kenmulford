@@ -11,13 +11,13 @@ Currently building seriously in the AI space — MCP servers, Claude Code toolin
 **Stack:** C# · .NET · Python · FastAPI · TypeScript · AWS · MS SQL · PostgreSQL
 
 **Notable projects:**
-- [Practicing Prayer](https://github.com/kenmulford/PracticingPrayer) — Cross-platform mobile prayer journal, live on App Store + Google Play
-- [Milestone Suite](https://github.com/kenmulford/milestone-suite) — A Claude Code dev-tools suite that carries a feature from brief to merged PRs, then checks the result fits the rest of the codebase. Add one marketplace, install four plugins:
-  - [milestone-bootstrapper](https://github.com/kenmulford/milestone-bootstrapper) — Captures your project's conventions, architecture, and framework decisions so the others build the way you would
-  - [milestone-feeder](https://github.com/kenmulford/milestone-feeder) — Turns a feature brief into a GitHub milestone of small, well-formed issues
-  - [milestone-driver](https://github.com/kenmulford/milestone-driver) — Drives every issue in a milestone to a merged PR — TDD-enforced and mechanically gated
-  - [milestone-coherence-reviewer](https://github.com/kenmulford/milestone-coherence-reviewer) — Checks each built change fits how the app is already built — fixing minor mismatches inline, filing the rest
-
+- [Practicing Prayer](https://github.com/kenmulford/PracticingPrayer): Cross-platform mobile prayer journal, live on App Store + Google Play
+- [Milestone Suite](https://github.com/kenmulford/milestone-suite): Claude Code plugins that carry a feature from brief to merged PRs, then check the result fits the rest of the codebase. One marketplace, five plugins:
+  - [milestone-bootstrapper](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-bootstrapper): Reads a repo and records its conventions, architecture, and config so the other plugins build the way you would
+  - [milestone-designer](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-designer): Turns a feature brief into a spec and mid-fidelity wireframes you approve before anything is planned
+  - [milestone-feeder](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-feeder): Turns a brief into a reviewed plan, then a GitHub milestone of small, well-formed issues
+  - [milestone-driver](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-driver): Triages every issue in a milestone, builds it test-first, reviews it, and merges on green CI
+  - [milestone-coherence-reviewer](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-coherence-reviewer): Checks each built change fits how the app is already built and files every finding as an issue
 ---
 
 📬 ken@kenmulford.com · [linkedin.com/in/kmulford](https://linkedin.com/in/kmulford)
