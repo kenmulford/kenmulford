@@ -18,8 +18,6 @@ Currently building seriously in the AI space — MCP servers, Claude Code toolin
   - [milestone-feeder](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-feeder): Turns a brief into a reviewed plan, then a GitHub milestone of small, well-formed issues
   - [milestone-driver](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-driver): Triages every issue in a milestone, builds it test-first, reviews it, and merges on green CI
   - [milestone-coherence-reviewer](https://github.com/kenmulford/milestone-suite/tree/main/plugins/milestone-coherence-reviewer): Checks each built change fits how the app is already built and files every finding as an issue
-- [PMSkills](https://github.com/kenmulford/PMSkills): 15 Claude Code skills for technical project managers that turn natural-language input into .docx, .xlsx, and .pptx deliverables
-
 ---
 
 📬 ken@kenmulford.com · [linkedin.com/in/kmulford](https://linkedin.com/in/kmulford)
